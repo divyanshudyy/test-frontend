@@ -4,7 +4,7 @@ export async function api<T = unknown>(
   path: string,
   options: RequestInit = {}
 ): Promise<T> {
-  const base = process.env.BASE_API_URL;
+  const base = process.env.NEXT_PUBLIC_API_URL;
   const url = `${base}${path}`;
 
   const res = await fetch(url, {
